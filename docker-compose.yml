@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  minicache:
+    build: .
+    ports:
+      - "6380:6380"
+    restart: unless-stopped
+    environment:
+      - LOG_LEVEL=INFO
